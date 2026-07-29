@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAG · Federación Argentina de Guardavidas</title>
+  <meta name="description" content="Federación Argentina de Guardavidas (FAG): formación, certificación y estadísticas de seguridad acuática en playas, ríos y balnearios de todo el país.">
+  <meta name="keywords" content="guardavidas argentina, federación de guardavidas, seguridad acuática, certificación guardavidas, prevención de ahogamiento">
+  <meta name="author" content="Federación Argentina de Guardavidas">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.fag-guardavidas.org.ar/">
+
+  <!-- Open Graph / SEO social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FAG · Federación Argentina de Guardavidas">
+  <meta property="og:title" content="FAG · Federación Argentina de Guardavidas">
+  <meta property="og:description" content="Formación, certificación y estadísticas de seguridad acuática en todo el país.">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:url" content="https://www.fag-guardavidas.org.ar/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <!-- Preconnect fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS (grid + utilidades) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Estilos propios (SASS compilado) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header>
+    <nav class="navbar navbar-expand-lg fag-nav" aria-label="Navegación principal">
+      <div class="container-fag">
+        <a class="navbar-brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">FAG</span>
+          Federación Argentina<br class="d-none d-md-block"> de Guardavidas
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <i class="bi bi-list fs-2" aria-hidden="true"></i>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+          <ul class="navbar-nav align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="pages/quienes-somos.html">Quiénes somos</a></li>
+            <li class="nav-item"><a class="nav-link" href="pages/formacion.html">Formación</a></li>
+            <li class="nav-item"><a class="nav-link" href="pages/estadisticas.html">Estadísticas</a></li>
+            <li class="nav-item"><a class="nav-link" href="pages/contacto.html">Contacto</a></li>
+            <li class="nav-item ms-lg-2"><a class="btn-nav-cta" href="pages/contacto.html#afiliacion">Afiliarme</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero__buoy" aria-hidden="true"></div>
+      <div class="hero__grid">
+        <div data-reveal>
+          <span class="hero__eyebrow">Seguridad acuática nacional</span>
+          <h1 class="hero__title">Cuidamos cada playa,<br>cada río, cada verano</h1>
+          <p class="hero__lead">La Federación Argentina de Guardavidas nuclea, forma y certifica a los guardavidas del país, y trabaja junto a municipios para reducir los ahogamientos en espacios acuáticos.</p>
+          <div class="hero__actions">
+            <a href="pages/formacion.html" class="btn-fag-primary">Formarme como guardavidas</a>
+            <a href="pages/estadisticas.html" class="btn-fag-ghost">Ver observatorio de datos</a>
+          </div>
+
+          <div class="hero__flagbar" aria-label="Referencia de banderas de estado del mar">
+            <ul class="flag-status__list">
+              <li class="flag-status__item flag-status--safe"><span class="flag-status__dot" aria-hidden="true"></span> Mar habilitado</li>
+              <li class="flag-status__item flag-status--caution"><span class="flag-status__dot" aria-hidden="true"></span> Precaución</li>
+              <li class="flag-status__item flag-status--danger"><span class="flag-status__dot" aria-hidden="true"></span> Baño no habilitado</li>
+            </ul>
+          </div>
+        </div>
+
+        <div data-reveal data-reveal-delay="150">
+          <div class="flag-status" aria-hidden="true">
+            <div class="flag-status__pole">
+              <div class="flag-status__flag" style="background:#1E9E7C"></div>
+            </div>
+            <span>Postas activas hoy: <strong class="text-mono">312</strong></span>
+          </div>
+        </div>
+      </div>
+      <svg class="wave-divider" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,32 C240,64 480,0 720,20 C960,40 1200,64 1440,28 L1440,60 L0,60 Z"></path>
+      </svg>
+    </section>
+
+    <!-- ===================== PILARES ===================== -->
+    <section class="section" aria-labelledby="pilares-title">
+      <div class="container-fag">
+        <div class="section__head" data-reveal>
+          <span class="eyebrow">Qué hacemos</span>
+          <h2 id="pilares-title">Cuatro pilares institucionales</h2>
+        </div>
+        <div class="pillars">
+          <article class="card-fag" data-reveal>
+            <div class="card-fag__icon" aria-hidden="true"><i class="bi bi-mortarboard"></i></div>
+            <h3 class="card-fag__title">Formación</h3>
+            <p class="card-fag__text">Programas de capacitación con validez nacional, desde aspirante hasta instructor.</p>
+          </article>
+          <article class="card-fag" data-reveal data-reveal-delay="100">
+            <div class="card-fag__icon" aria-hidden="true"><i class="bi bi-patch-check"></i></div>
+            <h3 class="card-fag__title">Certificación</h3>
+            <p class="card-fag__text">Estándares únicos de acreditación reconocidos por municipios y balnearios.</p>
+          </article>
+          <article class="card-fag" data-reveal data-reveal-delay="200">
+            <div class="card-fag__icon" aria-hidden="true"><i class="bi bi-bar-chart-line"></i></div>
+            <h3 class="card-fag__title">Observatorio de datos</h3>
+            <p class="card-fag__text">Relevamos rescates y ahogamientos para orientar políticas de prevención.</p>
+          </article>
+          <article class="card-fag" data-reveal data-reveal-delay="300">
+            <div class="card-fag__icon" aria-hidden="true"><i class="bi bi-megaphone"></i></div>
+            <h3 class="card-fag__title">Prevención</h3>
+            <p class="card-fag__text">Campañas de concientización en temporada alta junto a medios y escuelas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATS STRIP ===================== -->
+    <section class="section section--navy" aria-labelledby="stats-title">
+      <div class="container-fag">
+        <div class="section__head" data-reveal>
+          <span class="eyebrow" style="color:#FFC93C">En números</span>
+          <h2 id="stats-title">Guardavidas en todo el país</h2>
+        </div>
+        <div class="stats-strip">
+          <div class="stat-block stat-block--on-dark" data-reveal>
+            <span class="stat-block__number" data-counter="4200" data-counter-suffix="+">0</span>
+            <span class="stat-block__label">Guardavidas certificados</span>
+          </div>
+          <div class="stat-block stat-block--on-dark" data-reveal data-reveal-delay="100">
+            <span class="stat-block__number" data-counter="18" data-counter-suffix="">0</span>
+            <span class="stat-block__label">Provincias con delegación FAG</span>
+          </div>
+          <div class="stat-block stat-block--on-dark" data-reveal data-reveal-delay="200">
+            <span class="stat-block__number" data-counter="312" data-counter-suffix="">0</span>
+            <span class="stat-block__label">Postas activas en temporada</span>
+          </div>
+          <div class="stat-block stat-block--on-dark" data-reveal data-reveal-delay="300">
+            <span class="stat-block__number" data-counter="97" data-counter-suffix="%">0</span>
+            <span class="stat-block__label">Rescates con desenlace seguro</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NOTICIAS ===================== -->
+    <section class="section section--sand" aria-labelledby="news-title">
+      <div class="container-fag">
+        <div class="section__head" data-reveal>
+          <span class="eyebrow">Actualidad</span>
+          <h2 id="news-title">Novedades de la Federación</h2>
+        </div>
+        <div class="news-grid">
+          <article class="card-news" data-reveal>
+            <div class="card-news__img">
+              <img src="https://picsum.photos/seed/fag-costa/640/400" alt="Guardavidas observando la costa desde una posta de vigilancia" loading="lazy" width="640" height="400">
+            </div>
+            <div class="card-news__body">
+              <span class="card-news__date">15 nov 2025</span>
+              <h3 class="h4 mt-2">Arranca la temporada de verano 2025/26</h3>
+              <p>Más de 300 postas se activan en la Costa Atlántica con protocolos actualizados de señalización.</p>
+            </div>
+          </article>
+          <article class="card-news" data-reveal data-reveal-delay="100">
+            <div class="card-news__img">
+              <img src="https://picsum.photos/seed/fag-curso/640/401" alt="Grupo de aspirantes a guardavidas practicando maniobras de rescate" loading="lazy" width="640" height="400">
+            </div>
+            <div class="card-news__body">
+              <span class="card-news__date">2 oct 2025</span>
+              <h3 class="h4 mt-2">Nueva cohorte del curso de Instructor Nacional</h3>
+              <p>Abrimos inscripción para formar a los próximos instructores certificados por la FAG.</p>
+            </div>
+          </article>
+          <article class="card-news" data-reveal data-reveal-delay="200">
+            <div class="card-news__img">
+              <img src="https://picsum.photos/seed/fag-informe/640/402" alt="Reunión de referentes de la Federación presentando un informe" loading="lazy" width="640" height="400">
+            </div>
+            <div class="card-news__body">
+              <span class="card-news__date">28 ago 2025</span>
+              <h3 class="h4 mt-2">Presentamos el Informe Anual de Ahogamientos 2025</h3>
+              <p>Los datos muestran una baja del 12% interanual en zonas con postas habilitadas.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA / MAPA ===================== -->
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container-fag">
+        <div class="map-callout" data-reveal>
+          <div>
+            <span class="eyebrow">Encontrá tu delegación</span>
+            <h2 id="cta-title" class="h3">Presencia en 18 provincias</h2>
+            <p>Desde la Costa Atlántica hasta la Patagonia, la FAG articula con delegaciones locales la formación y supervisión de guardavidas.</p>
+            <a href="pages/contacto.html" class="btn-fag-outline mt-2">Ver delegaciones y contacto</a>
+          </div>
+          <div>
+            <div class="stat-bar">
+              <div class="stat-bar__head"><span>Costa Atlántica</span><span>128 postas</span></div>
+              <div class="stat-bar__track"><div class="stat-bar__fill" data-bar-fill="86"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="fag-footer">
+    <div class="container-fag">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <div class="fag-footer__brand mb-2">FAG</div>
+          <p class="mb-3" style="max-width:32ch">Federación Argentina de Guardavidas. Formación, certificación y prevención en seguridad acuática.</p>
+          <div class="fag-footer__social">
+            <a href="#" aria-label="FAG en Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="FAG en Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#" aria-label="FAG en YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="fag-footer__heading">Sitio</h3>
+          <ul class="fag-footer__list">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="pages/quienes-somos.html">Quiénes somos</a></li>
+            <li><a href="pages/formacion.html">Formación</a></li>
+            <li><a href="pages/estadisticas.html">Estadísticas</a></li>
+            <li><a href="pages/contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h3 class="fag-footer__heading">Formación</h3>
+          <ul class="fag-footer__list">
+            <li><a href="pages/formacion.html#niveles">Niveles de certificación</a></li>
+            <li><a href="pages/formacion.html#cursos">Cursos disponibles</a></li>
+            <li><a href="pages/formacion.html#faq">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h3 class="fag-footer__heading">Bandera de estado hoy</h3>
+          <div class="flag-status">
+            <div class="flag-status__pole"><div class="flag-status__flag" style="background:#1E9E7C"></div></div>
+            <span>Mar habilitado en la mayoría de las postas</span>
+          </div>
+        </div>
+      </div>
+      <div class="fag-footer__bottom">
+        <span>© <span id="current-year">2025</span> Federación Argentina de Guardavidas. Todos los derechos reservados.</span>
+        <span>Proyecto académico — sitio institucional ilustrativo</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (bundle incluye Popper, usado por navbar/accordion) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
